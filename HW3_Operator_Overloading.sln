@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HW3_Operator_Overloading", "HW3_Operator_Overloading.csproj", "{D7790AB0-8E40-438D-93A9-E49C86F05DFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D7790AB0-8E40-438D-93A9-E49C86F05DFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7790AB0-8E40-438D-93A9-E49C86F05DFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7790AB0-8E40-438D-93A9-E49C86F05DFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7790AB0-8E40-438D-93A9-E49C86F05DFD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A58B1707-88DE-4162-811E-CFD27C608520}
+	EndGlobalSection
+EndGlobal
